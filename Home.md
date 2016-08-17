@@ -6,9 +6,7 @@
 更新中...
 
 如果你觉得有用，请打赏作者一杯咖啡
-```html
 <img src="https://github.com/JerroldLee/weex-in-action/blob/master/pay.png" width="30%" height="auto" />
-```
 
 
 
