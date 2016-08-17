@@ -7,7 +7,7 @@
 
 如果你觉得有用，请打赏作者一杯咖啡
 
-<img src="https://github.com/JerroldLee/weex-in-action/blob/master/pay.png" width="40%" height="auto" />
+<img src="https://github.com/JerroldLee/weex-in-action/blob/master/pay.png" width="50%" height="auto" />
 
 
 
