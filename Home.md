@@ -6,7 +6,7 @@
 更新中...
 
 如果你觉得有用，请打赏作者一杯咖啡
-![100x100](https://github.com/JerroldLee/weex-in-action/blob/master/pay.png)
+![10x10](https://github.com/JerroldLee/weex-in-action/blob/master/pay.png)
 
 
 
